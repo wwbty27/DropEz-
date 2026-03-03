@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dropship Pro</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      font-size: 48px;
+      color: #22c55e;
+    }
+    .pricing {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+    .plan {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+    button {
+      background: #22c55e;
+      border: none;
+      padding: 10px 20px;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    input {
+      padding: 10px;
+      margin-top: 10px;
+      width: 80%;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Dropship Pro</h1>
+<p>Build Your Dropshipping Store Plan in Minutes</p>
+
+<div class="pricing">
+
+  <div class="plan">
+    <h2>Beginner</h2>
+    <p>$7.99</p>
+    <a href="https://cash.app/$YourCashtag" target="_blank">
+      <button>Pay with Cash App</button>
+    </a>
+  </div>
+
+  <div class="plan">
+    <h2>Pro</h2>
+    <p>$12.99</p>
+    <a href="https://cash.app/$YourCashtag" target="_blank">
+      <button>Pay with Cash App</button>
+    </a>
+  </div>
+
+  <div class="plan">
+    <h2>Ultra</h2>
+    <p>$24.99</p>
+    <a href="https://cash.app/$YourCashtag" target="_blank">
+      <button>Pay with Cash App</button>
+    </a>
+  </div>
+
+</div>
+
+<h2 style="margin-top:60px;">Enter Transaction ID After Payment</h2>
+<input type="text" placeholder="Paste Transaction ID Here">
+<br>
+<button>Submit</button>
+
+</body>
+</html>
